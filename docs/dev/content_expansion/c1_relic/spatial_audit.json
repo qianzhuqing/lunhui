@@ -1,0 +1,2644 @@
+{
+  "schema": 2,
+  "inputs_sha256": {
+    "scenes/maps/overworld.tscn": "f607ede122efb8ac206f295ea8c7da6fb935759e68e40dacf4e7d8beded45a59",
+    "assets/tilesets/jh_s2/world.tres": "91b0606467e9ab01ff4652a7a244d0a6d2b0d6e3ca2ffdd2ac71e863c25b886a",
+    "assets/tilesets/jh_s2/world_conditional.tres": "8a60642f38230dc07b7ee6303e4dd08b6b33056ef97b64af2eef56b4a9375599",
+    "assets/tilesets/jh_s2/visual/bindings.json": "b0a15e5f561b704e0cf378d677c24865604e4d115b1d37793c3e29a43959de88",
+    "assets/tilesets/jh_s2/visual/world/foreground_001.png": "c6943ff8ad1f02416eb97fef95b8650f907cddf73681463624d05753d565a08d",
+    "assets/tilesets/jh_s2/visual/world/foreground_002.png": "a8d475e7a94555264acc63e9812422008554f0a5ee43adb407be70b9a2122107",
+    "assets/tilesets/jh_s2/visual/world/foreground_003.png": "bdb60e7722a520f27ee1e96a53b0ef8cbddd612d5fafe61a3589b0ea87e0b6dd",
+    "assets/tilesets/jh_s2/visual/world/foreground_004.png": "7149c3342997e55a8d569ab579feda62393e776baa40de7bfdeddaa6c150c1e2",
+    "assets/tilesets/jh_s2/visual/world/foreground_005.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_006.png": "54a911d615db791fed33ae6d1f5085e3fd5cec4951db61e1c66369bc181d5f7e",
+    "assets/tilesets/jh_s2/visual/world/foreground_007.png": "656063308c32d88de229a095fe5122cc13d954148b695243143615fbdf9f4257",
+    "assets/tilesets/jh_s2/visual/world/foreground_008.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_009.png": "8d5cdb55481aa6e000024f6034eb1707eb84bb31f4b1eebcfabcaea3871260fa",
+    "assets/tilesets/jh_s2/visual/world/foreground_010.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_011.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_012.png": "76652bf7320130825c7a5bd00f549ed3dee4b1e349869cfcab7b586359b964d6",
+    "assets/tilesets/jh_s2/visual/world/foreground_013.png": "63976a6b224d7287346c1875cb03b5251d53076996f23a1bd93b6c7695c150e2",
+    "assets/tilesets/jh_s2/visual/world/foreground_014.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_015.png": "58516734c1620283c534e0b39ada3e257811b53a4dc6d5618be394d662eefeaf",
+    "assets/tilesets/jh_s2/visual/world/foreground_016.png": "bae84fee31c686f42f813420538d4fadb4eb72e66b79622d4334b6e6c2c01159",
+    "assets/tilesets/jh_s2/visual/world/foreground_017.png": "0825a6291a79fa6344a4ceca6f9f0feddad1ac82bf6a28a5dddead4d3ffee8bd",
+    "assets/tilesets/jh_s2/visual/world/foreground_018.png": "05179e6a1b53c4193904ddb328c627b433073f50c6fa1da5eb60df935a35a559",
+    "assets/tilesets/jh_s2/visual/world/foreground_019.png": "589c9d22c56cc714d676b9f413663929a70c835b806f4607d433330dfaba91ea",
+    "assets/tilesets/jh_s2/visual/world/foreground_020.png": "e84a9c522c75c30120a23b009cd9eb25bfaaa9e1759540b9b2c57642478edca6",
+    "assets/tilesets/jh_s2/visual/world/foreground_021.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_022.png": "125c5346c261210d254f4a34aa011092637d64df48de4b5b984bbd8428a5e15e",
+    "assets/tilesets/jh_s2/visual/world/foreground_023.png": "0453a940fe71c44c876a1f5c28e648648fbf93ff1e23b2d770ab053ef6b5b409",
+    "assets/tilesets/jh_s2/visual/world/foreground_024.png": "3e9b860f1a5d25858edb208143d3f492fcf0c5bd1c7529ab08d8f97a55b35079",
+    "assets/tilesets/jh_s2/visual/world/foreground_025.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_026.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_027.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_028.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_029.png": "3ba3a7127c27773c211b34d5f7f522dcd84adeaff467d3efef368225402daaf3",
+    "assets/tilesets/jh_s2/visual/world/foreground_030.png": "8a8706fc784f812b3d0b780666dd2b08124c806aedae952eb913a4ddee3854ab",
+    "assets/tilesets/jh_s2/visual/world/foreground_031.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_032.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_033.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_034.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_035.png": "529c049268d027de5a63b316b5a4597b517e4583076890092f660f50f7bbaae9",
+    "assets/tilesets/jh_s2/visual/world/foreground_036.png": "1090f10cf770e6e07d62abdc6ffa3736d844a2de0adef05c8b5ab143e93236d4",
+    "assets/tilesets/jh_s2/visual/world/foreground_037.png": "a67cff5064189d6d9d811ee6e3d56370a417a34d5987569bcf467a1c8688f012",
+    "assets/tilesets/jh_s2/visual/world/foreground_038.png": "c98325e22ba3060124b3da1379576ba29eb30d4ef34c85c4264025fd061ab556",
+    "assets/tilesets/jh_s2/visual/world/foreground_039.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_040.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_041.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_042.png": "7749695467907605cff84fde48d70bcb710edb0b6d597f88400a9cb479f53119",
+    "assets/tilesets/jh_s2/visual/world/foreground_043.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_044.png": "1ffff0bc5d56e6c20e86b78871788f47e8d850b3fac97189d6c80f83fde738d0",
+    "assets/tilesets/jh_s2/visual/world/foreground_045.png": "6cad987cc9c0201871132c6796c5e2d86350d257cdcf315415f42db766a9df9e",
+    "assets/tilesets/jh_s2/visual/world/foreground_046.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_047.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_048.png": "97cd691cd58894383bb5dc95c4df4437b064286371b7cceb2b8dbb413ec54866",
+    "assets/tilesets/jh_s2/visual/world/foreground_049.png": "9cd1050031ed89828793a7a3f931ca0e36f014048369c886f59ed814422d6671",
+    "assets/tilesets/jh_s2/visual/world/foreground_050.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_051.png": "3cc671763eb0e37c581b1d84008035911549554d7defd0b381dd25ff7ddab5c8",
+    "assets/tilesets/jh_s2/visual/world/foreground_052.png": "f95ff2f5235fcd66197234a94b195fb04b7d35ad0dc62e29c649dadb337eea38",
+    "assets/tilesets/jh_s2/visual/world/foreground_053.png": "4b1df5c4418c5f2b5c5881d02957661c48c569f770c5031dd866305db8a07592",
+    "assets/tilesets/jh_s2/visual/world/foreground_054.png": "16d3352db056b5fdf5d876477cf22f8470ca8d14262d3f78cac6a101170104bd",
+    "assets/tilesets/jh_s2/visual/world/foreground_055.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_056.png": "f70cf7095b744195be61d04ca179bdd73edfd68e72afa6ca29203cf4d72656e5",
+    "assets/tilesets/jh_s2/visual/world/foreground_057.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_058.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_059.png": "18f7ff45ec6a7166f0269c2fd36647e5b8483e713f83f1ee6ff1040960b9135a",
+    "assets/tilesets/jh_s2/visual/world/foreground_060.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_061.png": "898e99a96cbd9eab471c8919c32c385e0a0356814a451114eef4aacefbedbee2",
+    "assets/tilesets/jh_s2/visual/world/foreground_062.png": "1c719b13c83688e4fd8111f00a61408aec1531484d99d669aabc8e9130a7f29c",
+    "assets/tilesets/jh_s2/visual/world/foreground_063.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_064.png": "5d4c9d2138187f7583a5d1d45e5cdbdfe318a87dac29e59256800b4577226f17",
+    "assets/tilesets/jh_s2/visual/world/foreground_065.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_066.png": "4bcce3dfdfcb101e477ae368fe5d0e184c898a45a5413367196456af57e61005",
+    "assets/tilesets/jh_s2/visual/world/foreground_067.png": "fd134f127b382c789695267a78c8ca93a580156d46f501eab627342a6d0e162c",
+    "assets/tilesets/jh_s2/visual/world/foreground_068.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_069.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_070.png": "8cf8bbeea13cf8efdff9635857748add4d5e0948f9dbcc37a3245396d6b34a97",
+    "assets/tilesets/jh_s2/visual/world/foreground_071.png": "d7767a8bf17fc6d126e200d448d5f8c56e247da07f28987f6bcd1aa7b02c084b",
+    "assets/tilesets/jh_s2/visual/world/foreground_072.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_073.png": "a4d2bda4d4efa73346dab93426fb99b9b6f4cece2b8bcc6533c2044fc758b14c",
+    "assets/tilesets/jh_s2/visual/world/foreground_074.png": "a46fbb51dd19e52a67bb95b34b52f6807f2655d5727892dd0a0a306b605a2490",
+    "assets/tilesets/jh_s2/visual/world/foreground_075.png": "783d8499979b899325604f951ca222146b65b20b366859c82245cc826ad16093",
+    "assets/tilesets/jh_s2/visual/world/foreground_076.png": "ed5ec7678e38038c56e51dc6457c7258a8a6d2943dc6c21edfdc9f60166e6087",
+    "assets/tilesets/jh_s2/visual/world/foreground_077.png": "24e3b2872fc08a4dfb2270386b9e31a043356ad1870bf1388a5eaca6e068147d",
+    "assets/tilesets/jh_s2/visual/world/foreground_078.png": "cb09ceb4e79f24e0f9e410b6e81937989d78e4af696ee6f61c1398a53b5a8f34",
+    "assets/tilesets/jh_s2/visual/world/foreground_079.png": "4a8d55610bad4605238c12877e26afd7e3058d4faef4cb9242c7f5653916e5d8",
+    "assets/tilesets/jh_s2/visual/world/foreground_080.png": "44b7af0084861d2fe8809b550f001455aaf5ae42c744a2b3ceecd7be0044511e",
+    "assets/tilesets/jh_s2/visual/world/foreground_081.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_082.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_083.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_084.png": "8317d8237978898c16e367ed2450dc16f923728193874ecdeac77d6b03e2cab9",
+    "assets/tilesets/jh_s2/visual/world/foreground_085.png": "36dd1b6365e8c09901d7f1e922387690e180b8f022e5be286f4005d8bf1d8805",
+    "assets/tilesets/jh_s2/visual/world/foreground_086.png": "73256878bd4c26f6bf254f5dc41f60bab1527a0b8c8879c9941f5c250cc0d729",
+    "assets/tilesets/jh_s2/visual/world/foreground_087.png": "2801b48d1d596436fc090caf7121857645b0e49743cfc149ee12195dc6af7b8c",
+    "assets/tilesets/jh_s2/visual/world/foreground_088.png": "f8e1ce7247baccc46ef0030a92e89c53b992a0a7f3e61e388d1da52f8e931d6b",
+    "assets/tilesets/jh_s2/visual/world/foreground_089.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_090.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_091.png": "af6de81c6defd090967c15e38ae1a9fcf4263c959567edd8fe4ad0c66d8f29ed",
+    "assets/tilesets/jh_s2/visual/world/foreground_092.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_093.png": "8f99cd3930bd752f85853325f0ff6b0013f43f5c8b8eef84f8dc9c8b00f3b3a1",
+    "assets/tilesets/jh_s2/visual/world/foreground_094.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_095.png": "acf99da89a6982d0bb007c32d2aec625677ec1730d8850d17460377619f5b64f",
+    "assets/tilesets/jh_s2/visual/world/foreground_096.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_097.png": "9ab8801fe75f5b72eff7b91ed034705d81e90b33f516f3b1db2ce0eed7176a02",
+    "assets/tilesets/jh_s2/visual/world/foreground_098.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_099.png": "e4bdd4a0acb18fcc2cb8d22d3e7cc77534815f74b12eaf3fd3653df4b0c03b66",
+    "assets/tilesets/jh_s2/visual/world/foreground_100.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_101.png": "339e733f7e68aa6a3dd8186d897b2b117b5bf32a40f71dee3b24dd9aec35e175",
+    "assets/tilesets/jh_s2/visual/world/foreground_102.png": "9b8d8fa71ef15fc7a780210f2e02a6351fdadcd9f359204b0b4d1c3916554b45",
+    "assets/tilesets/jh_s2/visual/world/foreground_103.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_104.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_105.png": "8535d09b1e6dc13221f8eafa64125b8bfa07915b2f8f2c8e15dbd6088a958671",
+    "assets/tilesets/jh_s2/visual/world/foreground_106.png": "b4f94b7a106ddb8ed2bcc9a23cab7c5965237ee56daebec1863b48a9dca7e093",
+    "assets/tilesets/jh_s2/visual/world/foreground_107.png": "30df84f49934c74f25173aa31c243d35f464869969b78ba696e0ca1f398dc564",
+    "assets/tilesets/jh_s2/visual/world/foreground_108.png": "b9274cec9fbbf90306bb1d08303a4431cbcacf9935b284b171e89a9095c2556e",
+    "assets/tilesets/jh_s2/visual/world/foreground_109.png": "4bf363a240e82da3582ccbe2dfb1f5999daaad8ebdb98b9ef01577732be67e61",
+    "assets/tilesets/jh_s2/visual/world/foreground_110.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_111.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_112.png": "af62e2a379f8b1e5649e5549be4e4538a559922a5f869d6c92e3fb0452e84dcf",
+    "assets/tilesets/jh_s2/visual/world/foreground_113.png": "9a7644d7aa48a3aa7ea1e1387ef39b24a80920a41e8d5e4825533b3f6251173a",
+    "assets/tilesets/jh_s2/visual/world/foreground_114.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_115.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_116.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_117.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_118.png": "f4bf40f5c53fd57a46e32629ad1d2b703a3e7f650d686cfffe7b6d22e66cade3",
+    "assets/tilesets/jh_s2/visual/world/foreground_119.png": "3e4beec36064cc0b5cdad379373172d73f70aee3dc0038ed1db867bbe9e88221",
+    "assets/tilesets/jh_s2/visual/world/foreground_120.png": "409bb187023b9fb9c5d796f90a75a3db5babcf06f127e0f25c942102b6969a42",
+    "assets/tilesets/jh_s2/visual/world/foreground_121.png": "04206cd2ac80e0c70780e1d3878fce9e0486460c373beda42aea61eabcddde14",
+    "assets/tilesets/jh_s2/visual/world/foreground_122.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_123.png": "aeab572eab45f63f545fbc4a4e5334aa90a5d1b8178b70cf29035a55fa8c0a1f",
+    "assets/tilesets/jh_s2/visual/world/foreground_124.png": "17d4a75ca973ce113d4dcf09c50c5b991e4e65cba15c9e7b8fe213fefa710463",
+    "assets/tilesets/jh_s2/visual/world/foreground_125.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_126.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_127.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_128.png": "15d508b0947fdef6a6cfb0100b35dbc3a8cbaf51db28f8b720f6eefcea775b11",
+    "assets/tilesets/jh_s2/visual/world/foreground_129.png": "bf36d6b0d9e053983643dbd84f44eb05c76356cad3009b0f6548e523369705f3",
+    "assets/tilesets/jh_s2/visual/world/foreground_130.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_131.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_132.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_133.png": "26fef4eae11387b3cae097fcfe61b00033121826292d44e7b1aa5f0c4d0b7fd0",
+    "assets/tilesets/jh_s2/visual/world/foreground_134.png": "f81086e97ef05d4cb0a82a2e2521edb8d518e518c7d45e6818efa778daf54d0c",
+    "assets/tilesets/jh_s2/visual/world/foreground_135.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_136.png": "54449ae4b4ba877ef1cc549efb98bd270d1d2ba6fa95d29b87368bbb032db697",
+    "assets/tilesets/jh_s2/visual/world/foreground_137.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_138.png": "f84137232ab6f0183af3f6dc165c3495d668b8236a82e4e8cd3e7b5db0345508",
+    "assets/tilesets/jh_s2/visual/world/foreground_139.png": "54ccac04198bd657a41566558275d2a2666991a4839288ce278872808a50bafe",
+    "assets/tilesets/jh_s2/visual/world/foreground_140.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_141.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_142.png": "0d54b09696a3311929a789dc6ba64593cdc18f31ffccfdc528905d56d61a8c93",
+    "assets/tilesets/jh_s2/visual/world/foreground_143.png": "33febafe5054003314f2f02cea792cc204d8308de40eac1838d0a68f49e27b4d",
+    "assets/tilesets/jh_s2/visual/world/foreground_144.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_145.png": "0c71debc40c699a872cad5579eaee46dea0b038f048a798b6831c1fd32a47c0d",
+    "assets/tilesets/jh_s2/visual/world/foreground_146.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_147.png": "a6143936b652a6a15b47a69234294cf9f3a6b61ff77c4f699096c8050b99ba56",
+    "assets/tilesets/jh_s2/visual/world/foreground_148.png": "6ded1d82240b9fd53a2e56061db8e165e3477113f5ad1cfd231846ef36f72520",
+    "assets/tilesets/jh_s2/visual/world/foreground_149.png": "abb514559ecc959cf60f2959250b21f2e75bfda992df4601a8be6148b2b3eef7",
+    "assets/tilesets/jh_s2/visual/world/foreground_150.png": "5b0eef377cc1ea975f479b4a0fcc95d01ae9d9d95e354408623c0912db951ea3",
+    "assets/tilesets/jh_s2/visual/world/foreground_151.png": "789c35fff005b5ce95ec6a2f88687d8484678e8d72218a993dbf6e16fcfd8996",
+    "assets/tilesets/jh_s2/visual/world/foreground_152.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "assets/tilesets/jh_s2/visual/world/foreground_153.png": "0e716366c74a5797cbbd573943dc3aa32c77c0414c2e9b0d188485619b345f77",
+    "scenes/maps/scene_qingfengyi.tscn": "edb95921caecb255226ca16588e69534cc982dfd319d50d54411d6f2415f4581",
+    "assets/tilesets/jh_s2/qingfengyi.tres": "91b0606467e9ab01ff4652a7a244d0a6d2b0d6e3ca2ffdd2ac71e863c25b886a",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_001.png": "7cb14d940b3e8649d78556310cfa605e80691f6c7a231c26c370bc14935bcf44",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_002.png": "a55b25e3a9d1a7d0d6211342272bb5c60a90a3d50ee84ed0076dd7897cc65c2c",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_003.png": "a55b25e3a9d1a7d0d6211342272bb5c60a90a3d50ee84ed0076dd7897cc65c2c",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_004.png": "f0fc847a9ee6d59d6d215e4c2d07cac59387f18b56753aad66daf1f974e44ae7",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_005.png": "d41903819d35a7595156f6a2be27e309c08169a275604db8dcc74899354d1809",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_006.png": "d0e1983a5b43af0ad4356fee210b6c9b6153515e10fc774e9204e2336b0412ea",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_007.png": "7209a83720df333c080dd53f2710af299b863ca8fee44ed3a89f052f2c69b0ab",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_008.png": "6212eea7e242e7ac64d73fb0026b33e80852bf7967c1ac65304cea984c730353",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_009.png": "7788e33d277e01251c12e97ed476b9f96b43eb2e17eaac15ea8593db20fa6f48",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_010.png": "ac50ffca6c499c978cea2b29a9055e6d070222176ca882850af24dc8e151484c",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_011.png": "93f38e181efebd4d07de61dd98482ccd5c7d885dd6db318e47d0749d5d745e96",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_012.png": "cda9cf0f4aa628e57b886c83bc9aa0bd1844148538dc754abc4e8eb67793c7e9",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_013.png": "b5b538a5a2efcc6aeba9f2c40b0e4f9a059a163fc24ec063380dfd30819c69bf",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_014.png": "538f2e8b83881bd7fd1efca7f8b21d2457391306e7407753667510a6f37fef3e",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_015.png": "62cd1789687f3f85f845420b83c85716aaea8877b3c788afee2e0659ac59c7e4",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_016.png": "5ceb6b43c506ab1000ef13edf6a6a1b8bb1c6233260b47c359e9eb1565a45302",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_017.png": "60d6a7f8f10efba257af3b7613d9d0a0489275d9aa33a17091cd70346245e830",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_018.png": "e5e54ac19374164a3dde6b3eda05b37a754549f3338fd5d70d05a371caa96b7e",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_019.png": "56f0f4fd3a3c46b890be19d8aa601c03c6e79c8be47323b565359604ea4b74d7",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_020.png": "7a32957410c366e82541005fa2af6e8c77f5fcf020f1faa2c7bffec7faff9f29",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_021.png": "125417d1f53ec73bef535ff562d5a51269b7b9538d88c32d0f2bcb26881dc7e0",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_022.png": "9bae4680cb17411bb40ea06c89ea009da79ab5e01ebe49215ab7512f49d3a56d",
+    "assets/tilesets/jh_s2/visual/local/qingfengyi/foreground_023.png": "6dbfc6e01ac7c02a170bf10350c9f6946aa755921792c4cca6f72c9c81f20c35",
+    "scenes/maps/scene_cave.tscn": "e56884d413e38562d495b4edbdab80e012afb4c86c85e41837e4dae9cb5e5235",
+    "assets/tilesets/map_layout/scene_cave.tres": "2d7d0215b7a60be23feed7e5ebf7c8809410e8fec4dca68bea7870fe2fec5572",
+    "assets/tilesets/jh_f3/cave/bindings.json": "68d3d4c5dbd3bf0c1f8e835de6ef3075492eb0c464fa7b6d4ed1ccfe7f4f64ec",
+    "assets/tilesets/jh_f3/cave/foreground/part_001.png": "953cb5cbefb5a12657c34806a61b183b4a2cd6767218339716027e4cd23d6054",
+    "assets/tilesets/jh_f3/cave/foreground/part_002.png": "fc2a87ba6ebb0a62303d84222722206ca4c989cbcca81f0ec16bd88fdb1a78cb",
+    "assets/tilesets/jh_f3/cave/foreground/part_003.png": "c23320801eb364cfd3707a21d28ef54acabebc9dd8f3b56695c37a489b868687",
+    "assets/tilesets/jh_f3/cave/foreground/part_004.png": "91f580e101edf91df6563607046244526f975d91ef8ac044df166c5784d8aad7",
+    "assets/tilesets/jh_f3/cave/foreground/part_005.png": "c8dcfbea5bf7f9576883a9c91e45ea5f43dddd37247359564331fbcaa73e52c8",
+    "scenes/maps/scene_heifengzhai.tscn": "f8c7d1dab5923abfdf8f64e4d54b660cad0c914151ffc113e12614617e83d0fe",
+    "assets/tilesets/map_layout/scene_heifengzhai.tres": "5b5006f041a3fb3fbe49558fb66611b6d6fac58acdf23af4ab1cfa46fad7513a",
+    "assets/tilesets/jh_f3/heifengzhai/bindings.json": "7de04d647aa085dcabec47a7f323b1ccb7b0f5f9da27e299198c01dc97285098",
+    "assets/tilesets/jh_f3/heifengzhai/foreground/part_001.png": "cd2330d6c3bd455442fa8b37cc240631021e107bd30fc0c7ad44084012890ef7",
+    "assets/tilesets/jh_f3/heifengzhai/foreground/part_002.png": "2d84973299b6cd197e585610677987398113a24a3d64e67871657c56872bf3dd",
+    "assets/tilesets/jh_f3/heifengzhai/foreground/part_003.png": "dbc3b742d28061307c7aba137b510219386d55496974b0ff6b8d75af9527d848",
+    "assets/tilesets/jh_f3/heifengzhai/foreground/part_004.png": "9cbd7521216ce7125d11dad14021b7c508d6bca73cc159175db52d25be28b98d",
+    "assets/tilesets/jh_f3/heifengzhai/foreground/part_005.png": "33629d8822bf7ed7eff9438d2194f1eaccadf82a1a30036842e281e350626521",
+    "assets/tilesets/jh_f3/heifengzhai/foreground/part_006.png": "70e33081c4458439aeb040f5b558fcacbb7dd5c9b80a5d16e70ca3e8c369ba83",
+    "scenes/maps/scene_ferry_locked.tscn": "60610df7b02ad82cbe560fcdebb19a781f43829137e9ed7f1907949e0b753ec8",
+    "assets/tilesets/map_layout/scene_ferry_locked.tres": "a74538990f2de18cf81b29982f0252ca12316e3ce4093ec40c78ba8a40973afb",
+    "assets/tilesets/jh_f3/ferry_locked/bindings.json": "3142fdb80afef3cb5099a93312a4bd394d44b66f7f3e88c87376dd857978cfb8",
+    "assets/tilesets/jh_f3/ferry_locked/foreground/part_001.png": "ea88b1b049ad2f4a7859bb7d5e24d82f7b23d93d659355fcf229871f518b1ebf",
+    "assets/tilesets/jh_f3/ferry_locked/foreground/part_002.png": "4e851fe1d23db6bcb3970141ddb303cdaf26557ac4c812c4e6eeae11834f0bc4",
+    "assets/tilesets/jh_f3/ferry_locked/foreground/part_003.png": "155675f85210c07f4c8a9cfb9d78bb6e590ac4f3f306d8644357f578e7f778b9",
+    "scenes/maps/scene_shixi.tscn": "709b8a8cdb92458aae1ff482add8023bf8163c28d980dd14981ce2e923b1e4e0",
+    "assets/tilesets/map_layout/scene_shixi.tres": "ffe2a669dc32651ef8f212bbe28513acad52d69e34a8cae0fca3d457a7edf01e",
+    "assets/tilesets/jh_f3/shixi/bindings.json": "b6adafa515b7338666886aa271f7ccf288543b97772a22059a40b9f757efe48f",
+    "assets/tilesets/jh_f3/shixi/foreground/part_001.png": "91f2ebaf4b30d6cd5adab38b7164bbcdcfd760ddb82148c183771048ba51e827",
+    "assets/tilesets/jh_f3/shixi/foreground/part_002.png": "5db5e604d8c690245511d72129407c3889d40e76d0b3df63dff4b7a9ca107f61",
+    "assets/tilesets/jh_f3/shixi/foreground/part_003.png": "b2c29bc66e798d4e77dafa76e3293adbcc1032ea61522d89d946c0db92201047",
+    "assets/tilesets/jh_f3/shixi/foreground/part_004.png": "e7174510e008eaddf6653f35bd6620ad7c80982bbab95b9df102d2c0b44cca88",
+    "assets/tilesets/jh_f3/shixi/foreground/part_005.png": "df833394bbce63a624a67a1897e4e6c929e977aff1b1048e3d07077ab5bf930c",
+    "assets/tilesets/jh_f3/shixi/foreground/part_006.png": "a4c7ca98151df78ae1da8715ac2cd9bf9843905ca300b1c8d0fed759f806784a",
+    "assets/tilesets/jh_f3/shixi/foreground/rock_eaves_001.png": "509c0e8e5f9c634b912a8300d90d97745d446ff62661ce385818b16513c2838d",
+    "assets/tilesets/jh_f3/shixi/foreground/rock_eaves_002.png": "4361df1d749f27cf5d626801508782269936b7f55d2389b4156931ba88b35c07",
+    "assets/tilesets/jh_f3/shixi/foreground/rock_eaves_003.png": "b170e0faf4e912f7406098bb0ddefa1a546490ee167e6a443d71f2a9d7b1f6ec",
+    "assets/tilesets/jh_f3/shixi/foreground/rock_eaves_004.png": "8983e12d22378c15e8767c8ab2498c148148a50e8b5bfd0d33a2bad22c4a2c31",
+    "assets/tilesets/jh_f3/shixi/foreground/rock_eaves_005.png": "b177a80708506fdc169b16dcca14d224d49b36353b438fcc07eca672c8f7feda",
+    "data/tables/flavor_point.csv": "edde771f3138fa7ef4586471b2dc1cb8711ba698a1265d642372f1dc4dd64a78",
+    "data/tables/map_entrance.csv": "df4110c10781c5ca8139fc0d66d5af56f20911e93038ffa75422b81831fb8d64",
+    "data/tables/npc_def.csv": "5326c16b42a44b9445470cb496f5ead71ab0d6607791b659608eefec5cab50ae",
+    "src/world/OverworldController.cs": "8dd341ff5cdbe8c56a0cb539af66510231114e6bc3d45a94d0df355e09eedea9",
+    "src/world/OverworldMapEntrances.cs": "46f21a7941bd6ec1c19e69e9ab0c6fd9de2fd74a8689b112090012d7c7bdd605",
+    "src/world/OverworldRelic.cs": "3d0902bdbed6ef6b7628e4cf2058261d7079f2a160097feaab83bc4a2d93f369",
+    "src/world/LocalMapController.cs": "b1c7ad3ea26ca4b27ff0773a80bd6bce7051acb08aad2579f76ae83f3c3261a0",
+    "src/world/TriggerPoint.cs": "1bef288cb187661ea1866ffd25a43ded1f1466088e77f6bd1d491b7735e8ab8d",
+    "src/world/WalkGrid.cs": "4c33f9bc645e6db1a88cda0720b5ba4aecbb489d34e4fc45a55385eee4a46a10",
+    "src/core/WorldMapService.cs": "f02a5f32e1a44bf7c3c34b90f4891f37296e4607027d0ad77193c8c0235e9747"
+  },
+  "scenes": {
+    "overworld": {
+      "canvas": [
+        2432,
+        1920
+      ],
+      "zoom": 2,
+      "layers": {
+        "Ground": [
+          "assets/tilesets/jh_s2/world.tres",
+          2087
+        ],
+        "Decor": [
+          "assets/tilesets/jh_s2/world.tres",
+          2473
+        ],
+        "Conditional": [
+          "assets/tilesets/jh_s2/world_conditional.tres",
+          22
+        ]
+      },
+      "walk": 2087,
+      "foreground_count": 153,
+      "locked_portal": [
+        300,
+        1400
+      ]
+    },
+    "scene_qingfengyi": {
+      "canvas": [
+        1280,
+        960
+      ],
+      "zoom": 1,
+      "layers": {
+        "Ground": [
+          "assets/tilesets/jh_s2/qingfengyi.tres",
+          564
+        ],
+        "Decor": [
+          "assets/tilesets/jh_s2/qingfengyi.tres",
+          636
+        ]
+      },
+      "walk": 564,
+      "foreground_count": 23
+    },
+    "scene_cave": {
+      "canvas": [
+        1024,
+        768
+      ],
+      "zoom": 1.125,
+      "layers": {
+        "Ground": [
+          "assets/tilesets/map_layout/scene_cave.tres",
+          303
+        ],
+        "Decor": [
+          "assets/tilesets/map_layout/scene_cave.tres",
+          88
+        ]
+      },
+      "walk": 215,
+      "foreground_count": 5
+    },
+    "scene_heifengzhai": {
+      "canvas": [
+        1280,
+        2688
+      ],
+      "zoom": 1,
+      "layers": {
+        "Ground": [
+          "assets/tilesets/map_layout/scene_heifengzhai.tres",
+          2269
+        ],
+        "Decor": [
+          "assets/tilesets/map_layout/scene_heifengzhai.tres",
+          685
+        ]
+      },
+      "walk": 1584,
+      "foreground_count": 6
+    },
+    "scene_ferry_locked": {
+      "canvas": [
+        1024,
+        768
+      ],
+      "zoom": 1.125,
+      "layers": {
+        "Ground": [
+          "assets/tilesets/map_layout/scene_ferry_locked.tres",
+          768
+        ],
+        "Decor": [
+          "assets/tilesets/map_layout/scene_ferry_locked.tres",
+          415
+        ]
+      },
+      "walk": 353,
+      "foreground_count": 3
+    },
+    "scene_shixi": {
+      "canvas": [
+        1152,
+        832
+      ],
+      "zoom": 1,
+      "layers": {
+        "Ground": [
+          "assets/tilesets/map_layout/scene_shixi.tres",
+          550
+        ],
+        "Decor": [
+          "assets/tilesets/map_layout/scene_shixi.tres",
+          204
+        ]
+      },
+      "walk": 349,
+      "foreground_count": 11
+    }
+  },
+  "targets": [
+    {
+      "scene": "overworld",
+      "origin": "Markers/Node_n_qingfengyi",
+      "marker": "Markers/Observe_ob_luoyanpo_cart_01",
+      "marker_px": [
+        1072,
+        944
+      ],
+      "foot_px": [
+        1072,
+        928
+      ],
+      "threshold": 40,
+      "distance": 16.0,
+      "grid_steps": 26,
+      "route": [
+        [
+          350,
+          1050
+        ],
+        [
+          336,
+          1040
+        ],
+        [
+          368,
+          1040
+        ],
+        [
+          400,
+          1040
+        ],
+        [
+          432,
+          1040
+        ],
+        [
+          464,
+          1040
+        ],
+        [
+          496,
+          1040
+        ],
+        [
+          528,
+          1040
+        ],
+        [
+          528,
+          1008
+        ],
+        [
+          560,
+          1008
+        ],
+        [
+          592,
+          1008
+        ],
+        [
+          624,
+          1008
+        ],
+        [
+          656,
+          1008
+        ],
+        [
+          688,
+          1008
+        ],
+        [
+          720,
+          1008
+        ],
+        [
+          752,
+          1008
+        ],
+        [
+          784,
+          1008
+        ],
+        [
+          816,
+          1008
+        ],
+        [
+          816,
+          976
+        ],
+        [
+          848,
+          976
+        ],
+        [
+          880,
+          976
+        ],
+        [
+          912,
+          976
+        ],
+        [
+          944,
+          976
+        ],
+        [
+          976,
+          976
+        ],
+        [
+          1008,
+          976
+        ],
+        [
+          1040,
+          976
+        ],
+        [
+          1072,
+          976
+        ],
+        [
+          1072,
+          944
+        ],
+        [
+          1072,
+          928
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 16.0
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Return_scene_qingfengyi",
+      "marker": "Markers/Observe_ob_luoyanpo_cart_01",
+      "marker_px": [
+        1072,
+        944
+      ],
+      "foot_px": [
+        1072,
+        928
+      ],
+      "threshold": 40,
+      "distance": 16.0,
+      "grid_steps": 22,
+      "route": [
+        [
+          432,
+          1008
+        ],
+        [
+          432,
+          1008
+        ],
+        [
+          464,
+          1008
+        ],
+        [
+          496,
+          1008
+        ],
+        [
+          528,
+          1008
+        ],
+        [
+          560,
+          1008
+        ],
+        [
+          592,
+          1008
+        ],
+        [
+          624,
+          1008
+        ],
+        [
+          656,
+          1008
+        ],
+        [
+          688,
+          1008
+        ],
+        [
+          720,
+          1008
+        ],
+        [
+          752,
+          1008
+        ],
+        [
+          784,
+          1008
+        ],
+        [
+          816,
+          1008
+        ],
+        [
+          816,
+          976
+        ],
+        [
+          848,
+          976
+        ],
+        [
+          880,
+          976
+        ],
+        [
+          912,
+          976
+        ],
+        [
+          944,
+          976
+        ],
+        [
+          976,
+          976
+        ],
+        [
+          1008,
+          976
+        ],
+        [
+          1040,
+          976
+        ],
+        [
+          1072,
+          976
+        ],
+        [
+          1072,
+          944
+        ],
+        [
+          1072,
+          928
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 16.0
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Return_scene_qingfengyi",
+      "marker": "Markers/Observe_ob_luoyanpo_cart_02",
+      "marker_px": [
+        1008,
+        912
+      ],
+      "foot_px": [
+        1008,
+        912
+      ],
+      "threshold": 40,
+      "distance": 0.0,
+      "grid_steps": 21,
+      "route": [
+        [
+          432,
+          1008
+        ],
+        [
+          432,
+          1008
+        ],
+        [
+          464,
+          1008
+        ],
+        [
+          496,
+          1008
+        ],
+        [
+          528,
+          1008
+        ],
+        [
+          560,
+          1008
+        ],
+        [
+          592,
+          1008
+        ],
+        [
+          624,
+          1008
+        ],
+        [
+          656,
+          1008
+        ],
+        [
+          688,
+          1008
+        ],
+        [
+          720,
+          1008
+        ],
+        [
+          752,
+          1008
+        ],
+        [
+          784,
+          1008
+        ],
+        [
+          816,
+          1008
+        ],
+        [
+          816,
+          976
+        ],
+        [
+          848,
+          976
+        ],
+        [
+          880,
+          976
+        ],
+        [
+          912,
+          976
+        ],
+        [
+          944,
+          976
+        ],
+        [
+          976,
+          976
+        ],
+        [
+          1008,
+          976
+        ],
+        [
+          1008,
+          944
+        ],
+        [
+          1008,
+          912
+        ],
+        [
+          1008,
+          912
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 16.0
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Return_scene_qingfengyi",
+      "marker": "Markers/Observe_ob_luoyanpo_cart_03",
+      "marker_px": [
+        1136,
+        912
+      ],
+      "foot_px": [
+        1136,
+        912
+      ],
+      "threshold": 40,
+      "distance": 0.0,
+      "grid_steps": 25,
+      "route": [
+        [
+          432,
+          1008
+        ],
+        [
+          432,
+          1008
+        ],
+        [
+          464,
+          1008
+        ],
+        [
+          496,
+          1008
+        ],
+        [
+          528,
+          1008
+        ],
+        [
+          560,
+          1008
+        ],
+        [
+          592,
+          1008
+        ],
+        [
+          624,
+          1008
+        ],
+        [
+          656,
+          1008
+        ],
+        [
+          688,
+          1008
+        ],
+        [
+          720,
+          1008
+        ],
+        [
+          752,
+          1008
+        ],
+        [
+          784,
+          1008
+        ],
+        [
+          816,
+          1008
+        ],
+        [
+          816,
+          976
+        ],
+        [
+          848,
+          976
+        ],
+        [
+          880,
+          976
+        ],
+        [
+          912,
+          976
+        ],
+        [
+          944,
+          976
+        ],
+        [
+          976,
+          976
+        ],
+        [
+          1008,
+          976
+        ],
+        [
+          1040,
+          976
+        ],
+        [
+          1072,
+          976
+        ],
+        [
+          1104,
+          976
+        ],
+        [
+          1136,
+          976
+        ],
+        [
+          1136,
+          944
+        ],
+        [
+          1136,
+          912
+        ],
+        [
+          1136,
+          912
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 16.0
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Observe_ob_luoyanpo_cart_01",
+      "marker": "Markers/Portal_scene_shixi",
+      "marker_px": [
+        750,
+        1250
+      ],
+      "foot_px": [
+        750,
+        1250
+      ],
+      "threshold": 26,
+      "distance": 0.0,
+      "grid_steps": 20,
+      "route": [
+        [
+          1072,
+          944
+        ],
+        [
+          1072,
+          944
+        ],
+        [
+          1040,
+          944
+        ],
+        [
+          1008,
+          944
+        ],
+        [
+          976,
+          944
+        ],
+        [
+          944,
+          944
+        ],
+        [
+          912,
+          944
+        ],
+        [
+          880,
+          944
+        ],
+        [
+          848,
+          944
+        ],
+        [
+          816,
+          944
+        ],
+        [
+          784,
+          944
+        ],
+        [
+          752,
+          944
+        ],
+        [
+          752,
+          976
+        ],
+        [
+          752,
+          1008
+        ],
+        [
+          752,
+          1040
+        ],
+        [
+          752,
+          1072
+        ],
+        [
+          752,
+          1104
+        ],
+        [
+          752,
+          1136
+        ],
+        [
+          752,
+          1168
+        ],
+        [
+          752,
+          1200
+        ],
+        [
+          752,
+          1232
+        ],
+        [
+          752,
+          1264
+        ],
+        [
+          750,
+          1250
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Observe_ob_luoyanpo_cart_01",
+      "marker": "Markers/Portal_scene_cave",
+      "marker_px": [
+        1400,
+        1300
+      ],
+      "foot_px": [
+        1400,
+        1300
+      ],
+      "threshold": 26,
+      "distance": 0.0,
+      "grid_steps": 21,
+      "route": [
+        [
+          1072,
+          944
+        ],
+        [
+          1072,
+          944
+        ],
+        [
+          1104,
+          944
+        ],
+        [
+          1136,
+          944
+        ],
+        [
+          1168,
+          944
+        ],
+        [
+          1200,
+          944
+        ],
+        [
+          1232,
+          944
+        ],
+        [
+          1264,
+          944
+        ],
+        [
+          1296,
+          944
+        ],
+        [
+          1328,
+          944
+        ],
+        [
+          1360,
+          944
+        ],
+        [
+          1392,
+          944
+        ],
+        [
+          1392,
+          976
+        ],
+        [
+          1392,
+          1008
+        ],
+        [
+          1392,
+          1040
+        ],
+        [
+          1392,
+          1072
+        ],
+        [
+          1392,
+          1104
+        ],
+        [
+          1392,
+          1136
+        ],
+        [
+          1392,
+          1168
+        ],
+        [
+          1392,
+          1200
+        ],
+        [
+          1392,
+          1232
+        ],
+        [
+          1392,
+          1264
+        ],
+        [
+          1392,
+          1296
+        ],
+        [
+          1400,
+          1300
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Observe_ob_luoyanpo_cart_01",
+      "marker": "Markers/Portal_scene_heifengzhai",
+      "marker_px": [
+        1750,
+        700
+      ],
+      "foot_px": [
+        1750,
+        700
+      ],
+      "threshold": 26,
+      "distance": 0.0,
+      "grid_steps": 29,
+      "route": [
+        [
+          1072,
+          944
+        ],
+        [
+          1072,
+          944
+        ],
+        [
+          1104,
+          944
+        ],
+        [
+          1136,
+          944
+        ],
+        [
+          1168,
+          944
+        ],
+        [
+          1200,
+          944
+        ],
+        [
+          1232,
+          944
+        ],
+        [
+          1264,
+          944
+        ],
+        [
+          1296,
+          944
+        ],
+        [
+          1328,
+          944
+        ],
+        [
+          1360,
+          944
+        ],
+        [
+          1392,
+          944
+        ],
+        [
+          1424,
+          944
+        ],
+        [
+          1456,
+          944
+        ],
+        [
+          1488,
+          944
+        ],
+        [
+          1520,
+          944
+        ],
+        [
+          1552,
+          944
+        ],
+        [
+          1584,
+          944
+        ],
+        [
+          1616,
+          944
+        ],
+        [
+          1648,
+          944
+        ],
+        [
+          1680,
+          944
+        ],
+        [
+          1712,
+          944
+        ],
+        [
+          1744,
+          944
+        ],
+        [
+          1744,
+          912
+        ],
+        [
+          1744,
+          880
+        ],
+        [
+          1744,
+          848
+        ],
+        [
+          1744,
+          816
+        ],
+        [
+          1744,
+          784
+        ],
+        [
+          1744,
+          752
+        ],
+        [
+          1744,
+          720
+        ],
+        [
+          1744,
+          688
+        ],
+        [
+          1750,
+          700
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 16.0
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Observe_ob_luoyanpo_cart_01",
+      "marker": "Markers/Portal_scene_qingfengyi",
+      "marker_px": [
+        350,
+        1050
+      ],
+      "foot_px": [
+        350,
+        1050
+      ],
+      "threshold": 26,
+      "distance": 0.0,
+      "grid_steps": 26,
+      "route": [
+        [
+          1072,
+          944
+        ],
+        [
+          1072,
+          944
+        ],
+        [
+          1040,
+          944
+        ],
+        [
+          1008,
+          944
+        ],
+        [
+          976,
+          944
+        ],
+        [
+          944,
+          944
+        ],
+        [
+          912,
+          944
+        ],
+        [
+          880,
+          944
+        ],
+        [
+          848,
+          944
+        ],
+        [
+          816,
+          944
+        ],
+        [
+          784,
+          944
+        ],
+        [
+          752,
+          944
+        ],
+        [
+          720,
+          944
+        ],
+        [
+          688,
+          944
+        ],
+        [
+          688,
+          976
+        ],
+        [
+          656,
+          976
+        ],
+        [
+          624,
+          976
+        ],
+        [
+          592,
+          976
+        ],
+        [
+          560,
+          976
+        ],
+        [
+          528,
+          976
+        ],
+        [
+          496,
+          976
+        ],
+        [
+          464,
+          976
+        ],
+        [
+          432,
+          976
+        ],
+        [
+          400,
+          976
+        ],
+        [
+          368,
+          976
+        ],
+        [
+          336,
+          976
+        ],
+        [
+          336,
+          1008
+        ],
+        [
+          336,
+          1040
+        ],
+        [
+          350,
+          1050
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 10.0
+    },
+    {
+      "scene": "overworld",
+      "origin": "Markers/Return_scene_shixi",
+      "marker": "Markers/Portal_scene_shixi",
+      "marker_px": [
+        750,
+        1250
+      ],
+      "foot_px": [
+        750,
+        1250
+      ],
+      "threshold": 26,
+      "distance": 0.0,
+      "grid_steps": 3,
+      "route": [
+        [
+          752,
+          1168
+        ],
+        [
+          752,
+          1168
+        ],
+        [
+          752,
+          1200
+        ],
+        [
+          752,
+          1232
+        ],
+        [
+          752,
+          1264
+        ],
+        [
+          750,
+          1250
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "scene_qingfengyi",
+      "origin": "Characters/player_spawn",
+      "marker": "Characters/npc_slot_02",
+      "marker_px": [
+        720,
+        560
+      ],
+      "foot_px": [
+        720,
+        560
+      ],
+      "threshold": 30,
+      "distance": 0.0,
+      "grid_steps": 11,
+      "route": [
+        [
+          624,
+          816
+        ],
+        [
+          624,
+          816
+        ],
+        [
+          656,
+          816
+        ],
+        [
+          688,
+          816
+        ],
+        [
+          720,
+          816
+        ],
+        [
+          720,
+          784
+        ],
+        [
+          720,
+          752
+        ],
+        [
+          720,
+          720
+        ],
+        [
+          720,
+          688
+        ],
+        [
+          720,
+          656
+        ],
+        [
+          720,
+          624
+        ],
+        [
+          720,
+          592
+        ],
+        [
+          720,
+          560
+        ],
+        [
+          720,
+          560
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 16.0
+    },
+    {
+      "scene": "scene_qingfengyi",
+      "origin": "Characters/npc_slot_02",
+      "marker": "Markers/Exit_scene_qingfengyi",
+      "marker_px": [
+        624,
+        880
+      ],
+      "foot_px": [
+        624,
+        880
+      ],
+      "threshold": 28,
+      "distance": 0.0,
+      "grid_steps": 13,
+      "route": [
+        [
+          720,
+          560
+        ],
+        [
+          720,
+          560
+        ],
+        [
+          688,
+          560
+        ],
+        [
+          656,
+          560
+        ],
+        [
+          624,
+          560
+        ],
+        [
+          624,
+          592
+        ],
+        [
+          624,
+          624
+        ],
+        [
+          624,
+          656
+        ],
+        [
+          624,
+          688
+        ],
+        [
+          624,
+          720
+        ],
+        [
+          624,
+          752
+        ],
+        [
+          624,
+          784
+        ],
+        [
+          624,
+          816
+        ],
+        [
+          624,
+          848
+        ],
+        [
+          624,
+          880
+        ],
+        [
+          624,
+          880
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "scene_cave",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/cave_01/Exit_scene_cave",
+      "marker_px": [
+        176,
+        496
+      ],
+      "foot_px": [
+        176,
+        496
+      ],
+      "threshold": 28,
+      "distance": 0.0,
+      "grid_steps": 3,
+      "route": [
+        [
+          176,
+          400
+        ],
+        [
+          176,
+          400
+        ],
+        [
+          176,
+          432
+        ],
+        [
+          176,
+          464
+        ],
+        [
+          176,
+          496
+        ],
+        [
+          176,
+          496
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 22.0
+    },
+    {
+      "scene": "scene_cave",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/cave_02/Trigger_trig_dig",
+      "marker_px": [
+        784,
+        400
+      ],
+      "foot_px": [
+        784,
+        400
+      ],
+      "threshold": 30,
+      "distance": 0.0,
+      "grid_steps": 19,
+      "route": [
+        [
+          176,
+          400
+        ],
+        [
+          176,
+          400
+        ],
+        [
+          208,
+          400
+        ],
+        [
+          240,
+          400
+        ],
+        [
+          272,
+          400
+        ],
+        [
+          304,
+          400
+        ],
+        [
+          336,
+          400
+        ],
+        [
+          368,
+          400
+        ],
+        [
+          400,
+          400
+        ],
+        [
+          432,
+          400
+        ],
+        [
+          464,
+          400
+        ],
+        [
+          496,
+          400
+        ],
+        [
+          528,
+          400
+        ],
+        [
+          560,
+          400
+        ],
+        [
+          592,
+          400
+        ],
+        [
+          624,
+          400
+        ],
+        [
+          656,
+          400
+        ],
+        [
+          688,
+          400
+        ],
+        [
+          720,
+          400
+        ],
+        [
+          752,
+          400
+        ],
+        [
+          784,
+          400
+        ],
+        [
+          784,
+          400
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 10.0
+    },
+    {
+      "scene": "scene_cave",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/cave_01/Observe_r34_rescue_catch",
+      "marker_px": [
+        336,
+        416
+      ],
+      "foot_px": [
+        336,
+        416
+      ],
+      "threshold": 40,
+      "distance": 0.0,
+      "grid_steps": 6,
+      "route": [
+        [
+          176,
+          400
+        ],
+        [
+          176,
+          400
+        ],
+        [
+          208,
+          400
+        ],
+        [
+          240,
+          400
+        ],
+        [
+          272,
+          400
+        ],
+        [
+          304,
+          400
+        ],
+        [
+          336,
+          400
+        ],
+        [
+          336,
+          432
+        ],
+        [
+          336,
+          416
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "scene_heifengzhai",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/hf1_cell/Event_ev_shen_rescue",
+      "marker_px": [
+        720,
+        848
+      ],
+      "foot_px": [
+        720,
+        848
+      ],
+      "threshold": 40,
+      "distance": 0.0,
+      "grid_steps": 37,
+      "route": [
+        [
+          208,
+          176
+        ],
+        [
+          208,
+          176
+        ],
+        [
+          240,
+          176
+        ],
+        [
+          272,
+          176
+        ],
+        [
+          304,
+          176
+        ],
+        [
+          336,
+          176
+        ],
+        [
+          368,
+          176
+        ],
+        [
+          400,
+          176
+        ],
+        [
+          432,
+          176
+        ],
+        [
+          464,
+          176
+        ],
+        [
+          496,
+          176
+        ],
+        [
+          528,
+          176
+        ],
+        [
+          560,
+          176
+        ],
+        [
+          592,
+          176
+        ],
+        [
+          624,
+          176
+        ],
+        [
+          656,
+          176
+        ],
+        [
+          688,
+          176
+        ],
+        [
+          720,
+          176
+        ],
+        [
+          720,
+          208
+        ],
+        [
+          720,
+          240
+        ],
+        [
+          720,
+          272
+        ],
+        [
+          720,
+          304
+        ],
+        [
+          720,
+          336
+        ],
+        [
+          720,
+          368
+        ],
+        [
+          720,
+          400
+        ],
+        [
+          720,
+          432
+        ],
+        [
+          720,
+          464
+        ],
+        [
+          720,
+          496
+        ],
+        [
+          720,
+          528
+        ],
+        [
+          720,
+          560
+        ],
+        [
+          720,
+          592
+        ],
+        [
+          720,
+          624
+        ],
+        [
+          720,
+          656
+        ],
+        [
+          720,
+          688
+        ],
+        [
+          720,
+          720
+        ],
+        [
+          720,
+          752
+        ],
+        [
+          720,
+          784
+        ],
+        [
+          720,
+          816
+        ],
+        [
+          720,
+          848
+        ],
+        [
+          720,
+          848
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 10.0
+    },
+    {
+      "scene": "scene_heifengzhai",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/hf1_cell/Event_ev_cell_heal",
+      "marker_px": [
+        624,
+        848
+      ],
+      "foot_px": [
+        624,
+        848
+      ],
+      "threshold": 40,
+      "distance": 0.0,
+      "grid_steps": 40,
+      "route": [
+        [
+          208,
+          176
+        ],
+        [
+          208,
+          176
+        ],
+        [
+          240,
+          176
+        ],
+        [
+          272,
+          176
+        ],
+        [
+          304,
+          176
+        ],
+        [
+          336,
+          176
+        ],
+        [
+          368,
+          176
+        ],
+        [
+          400,
+          176
+        ],
+        [
+          432,
+          176
+        ],
+        [
+          464,
+          176
+        ],
+        [
+          496,
+          176
+        ],
+        [
+          528,
+          176
+        ],
+        [
+          560,
+          176
+        ],
+        [
+          592,
+          176
+        ],
+        [
+          624,
+          176
+        ],
+        [
+          656,
+          176
+        ],
+        [
+          688,
+          176
+        ],
+        [
+          720,
+          176
+        ],
+        [
+          720,
+          208
+        ],
+        [
+          720,
+          240
+        ],
+        [
+          720,
+          272
+        ],
+        [
+          720,
+          304
+        ],
+        [
+          720,
+          336
+        ],
+        [
+          720,
+          368
+        ],
+        [
+          720,
+          400
+        ],
+        [
+          720,
+          432
+        ],
+        [
+          720,
+          464
+        ],
+        [
+          720,
+          496
+        ],
+        [
+          720,
+          528
+        ],
+        [
+          720,
+          560
+        ],
+        [
+          720,
+          592
+        ],
+        [
+          720,
+          624
+        ],
+        [
+          688,
+          624
+        ],
+        [
+          688,
+          656
+        ],
+        [
+          688,
+          688
+        ],
+        [
+          688,
+          720
+        ],
+        [
+          688,
+          752
+        ],
+        [
+          656,
+          752
+        ],
+        [
+          624,
+          752
+        ],
+        [
+          624,
+          784
+        ],
+        [
+          624,
+          816
+        ],
+        [
+          624,
+          848
+        ],
+        [
+          624,
+          848
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 10.0
+    },
+    {
+      "scene": "scene_heifengzhai",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/hf1_gate/Exit_scene_heifengzhai",
+      "marker_px": [
+        176,
+        176
+      ],
+      "foot_px": [
+        176,
+        176
+      ],
+      "threshold": 28,
+      "distance": 0.0,
+      "grid_steps": 1,
+      "route": [
+        [
+          208,
+          176
+        ],
+        [
+          208,
+          176
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          176,
+          176
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "scene_ferry_locked",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/Observe_ob_dukou_pile_04",
+      "marker_px": [
+        496,
+        400
+      ],
+      "foot_px": [
+        496,
+        432
+      ],
+      "threshold": 40,
+      "distance": 32.0,
+      "grid_steps": 11,
+      "route": [
+        [
+          176,
+          464
+        ],
+        [
+          176,
+          464
+        ],
+        [
+          208,
+          464
+        ],
+        [
+          240,
+          464
+        ],
+        [
+          272,
+          464
+        ],
+        [
+          304,
+          464
+        ],
+        [
+          336,
+          464
+        ],
+        [
+          368,
+          464
+        ],
+        [
+          400,
+          464
+        ],
+        [
+          432,
+          464
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          496,
+          464
+        ],
+        [
+          496,
+          432
+        ],
+        [
+          496,
+          432
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 32
+    },
+    {
+      "scene": "scene_shixi",
+      "origin": "Characters/player_spawn",
+      "marker": "Markers/mz_06/Trigger_trig_shixi_reward",
+      "marker_px": [
+        976,
+        720
+      ],
+      "foot_px": [
+        976,
+        720
+      ],
+      "threshold": 30,
+      "distance": 0.0,
+      "grid_steps": 35,
+      "route": [
+        [
+          176,
+          400
+        ],
+        [
+          176,
+          400
+        ],
+        [
+          208,
+          400
+        ],
+        [
+          240,
+          400
+        ],
+        [
+          272,
+          400
+        ],
+        [
+          304,
+          400
+        ],
+        [
+          336,
+          400
+        ],
+        [
+          368,
+          400
+        ],
+        [
+          400,
+          400
+        ],
+        [
+          432,
+          400
+        ],
+        [
+          464,
+          400
+        ],
+        [
+          496,
+          400
+        ],
+        [
+          528,
+          400
+        ],
+        [
+          560,
+          400
+        ],
+        [
+          592,
+          400
+        ],
+        [
+          624,
+          400
+        ],
+        [
+          656,
+          400
+        ],
+        [
+          688,
+          400
+        ],
+        [
+          720,
+          400
+        ],
+        [
+          752,
+          400
+        ],
+        [
+          784,
+          400
+        ],
+        [
+          816,
+          400
+        ],
+        [
+          848,
+          400
+        ],
+        [
+          880,
+          400
+        ],
+        [
+          912,
+          400
+        ],
+        [
+          944,
+          400
+        ],
+        [
+          976,
+          400
+        ],
+        [
+          976,
+          432
+        ],
+        [
+          976,
+          464
+        ],
+        [
+          976,
+          496
+        ],
+        [
+          976,
+          528
+        ],
+        [
+          976,
+          560
+        ],
+        [
+          976,
+          592
+        ],
+        [
+          976,
+          624
+        ],
+        [
+          976,
+          656
+        ],
+        [
+          976,
+          688
+        ],
+        [
+          976,
+          720
+        ],
+        [
+          976,
+          720
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 10.0
+    },
+    {
+      "scene": "scene_shixi",
+      "origin": "Markers/mz_06/Trigger_trig_shixi_reward",
+      "marker": "Markers/mz_01/Exit_scene_shixi",
+      "marker_px": [
+        112,
+        400
+      ],
+      "foot_px": [
+        112,
+        400
+      ],
+      "threshold": 28,
+      "distance": 0.0,
+      "grid_steps": 37,
+      "route": [
+        [
+          976,
+          720
+        ],
+        [
+          976,
+          720
+        ],
+        [
+          976,
+          688
+        ],
+        [
+          976,
+          656
+        ],
+        [
+          976,
+          624
+        ],
+        [
+          976,
+          592
+        ],
+        [
+          976,
+          560
+        ],
+        [
+          976,
+          528
+        ],
+        [
+          976,
+          496
+        ],
+        [
+          944,
+          496
+        ],
+        [
+          912,
+          496
+        ],
+        [
+          880,
+          496
+        ],
+        [
+          848,
+          496
+        ],
+        [
+          848,
+          464
+        ],
+        [
+          816,
+          464
+        ],
+        [
+          784,
+          464
+        ],
+        [
+          752,
+          464
+        ],
+        [
+          720,
+          464
+        ],
+        [
+          688,
+          464
+        ],
+        [
+          656,
+          464
+        ],
+        [
+          624,
+          464
+        ],
+        [
+          592,
+          464
+        ],
+        [
+          560,
+          464
+        ],
+        [
+          528,
+          464
+        ],
+        [
+          496,
+          464
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          432,
+          464
+        ],
+        [
+          400,
+          464
+        ],
+        [
+          368,
+          464
+        ],
+        [
+          368,
+          432
+        ],
+        [
+          336,
+          432
+        ],
+        [
+          304,
+          432
+        ],
+        [
+          272,
+          432
+        ],
+        [
+          240,
+          432
+        ],
+        [
+          208,
+          432
+        ],
+        [
+          176,
+          432
+        ],
+        [
+          144,
+          432
+        ],
+        [
+          112,
+          432
+        ],
+        [
+          112,
+          400
+        ],
+        [
+          112,
+          400
+        ]
+      ],
+      "foreground_body_overlap": {},
+      "foreground_marker_overlap": {},
+      "sampled_clearance_capped_32": 10.0
+    }
+  ]
+}
